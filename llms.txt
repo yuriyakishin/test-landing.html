@@ -19,10 +19,12 @@ Note: this is a demo landing page made for a test assignment. Versalo is a ficti
 
 ## How to start
 
-1. Sign up with a name and email.
-2. Open the link from the email and approve access in Shopify.
-3. Pick languages and press Translate.
+Sign up with a name and email. Versalo emails a link to connect the Shopify store and start the 14-day trial; then pick languages and press Translate.
 
 ## Pages
 
 - [Landing page](https://yu.net.ua/test/landing.html): product overview, features, pricing and the free trial sign-up form.
+
+## Optional
+
+- [Full text](https://yu.net.ua/test/llms-full.txt): the complete landing page text in Markdown.

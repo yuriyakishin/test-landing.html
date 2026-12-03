@@ -1,0 +1,79 @@
+# Versalo
+
+> Versalo translates a Shopify store into 30 languages in one click: products, collections, pages, menus, checkout text and SEO tags. Each language gets its own URL, and new or edited products are translated automatically.
+
+Note: this is a demo landing page made for a test assignment. Versalo is a fictional product; there is no real service or sign-up behind it.
+
+Source page: https://yu.net.ua/test/landing.html
+
+This file contains the full text of the landing page, section by section.
+
+## Hero
+
+Translation app for Shopify stores
+
+### Sell in 30 languages by Friday
+
+**Versalo translates your Shopify store into 30 languages in one click.** Products, pages, menus, checkout and SEO tags. Shoppers abroad read your store in their own language, and you keep running it in yours.
+
+Your store (English, yourstore.com) is shown live in 30 languages: German (DE), French (FR), Spanish (ES), Italian (IT), Portuguese (PT), Dutch (NL), Polish (PL), Swedish (SV), Danish (DA), Norwegian (NO), Finnish (FI), Czech (CS), Slovak (SK), Hungarian (HU), Romanian (RO), Bulgarian (BG), Greek (EL), Turkish (TR), Ukrainian (UK), Japanese (JA), Korean (KO), Chinese (ZH), Arabic (AR), Hebrew (HE), Hindi (HI), Thai (TH), Vietnamese (VI), Indonesian (ID), Malay (MS), Lithuanian (LT).
+
+Call to action: Try Versalo free. 14-day trial, no credit card.
+
+## Languages
+
+Versalo translates your store into 30 languages, including Deutsch, Français, Español, Italiano, 日本語, Polski, Nederlands, 한국어, Português and 21 more.
+
+## Store translation: Translation that runs itself
+
+Versalo translates, publishes and updates every language for you. No translators, no copy-pasting.
+
+### Your whole store in one click
+
+Products, collections, pages, menus and checkout text. Pick your languages, press Translate, and the store is ready in minutes, not weeks.
+
+### Found on Google in every language
+
+Each language gets its own URL, like `/de/` or `/fr/`, with translated titles and meta descriptions. People find you when they search in their own language.
+
+### New products translate themselves
+
+Add a product or edit a description, and Versalo updates every language on its own. No exports, no spreadsheets, nothing to remember.
+
+## Pricing: One plan, a fair price
+
+Less than one hour of a translator's time, every month. Try it for 14 days. Cancel any time.
+
+- 14 days free, no credit card
+- Cancel any time from your Shopify admin
+- Your translations stay in your store
+
+### Starter — $19/month
+
+14 days free. Billed monthly after your free trial.
+
+Included:
+
+- All 30 languages
+- Up to 500 products
+- SEO URLs and translated meta tags
+- Automatic updates for new and edited products
+
+Call to action: Start free trial. No credit card needed to start.
+
+## Free trial: Start your free trial
+
+Two fields, and you are in. We will email you a link to connect your store.
+
+Sign-up form fields:
+
+- Name (required)
+- Email (required, must be a valid email address)
+
+Button: Create my account. No credit card needed. Cancel any time.
+
+After sign-up: "Thanks, {name}! You are on the list. We sent a link to {email}. Open it to connect your Shopify store and start your 14-day trial."
+
+## Footer
+
+© 2026 Versalo
